@@ -1,0 +1,29 @@
+{
+  "title": "Profil",
+  "intro": "Du code solide. Des équipes qui avancent.",
+  "entries": [
+    {
+      "id": "maxime",
+      "label": "Maxime Flahou",
+      "subtitle": "Lead tech · Frontend",
+      "paragraphs": [
+        "Développeur frontend senior spécialisé Angular, avec près de 10 ans d’expérience dans la conception d’applications critiques à forte exigence de qualité.",
+        "Architecture, développement, revues de code, performance et formation : j’accompagne les applications autant que les équipes."
+      ],
+      "items": [
+        "Angular · TypeScript · Architecture",
+        "Concevoir des solutions robustes",
+        "Partager les connaissances et faire progresser les équipes"
+      ]
+    },
+    {
+      "id": "langues",
+      "label": "Langues",
+      "subtitle": "Français / anglais",
+      "items": [
+        "Français — langue maternelle",
+        "Anglais — avancé"
+      ]
+    }
+  ]
+}

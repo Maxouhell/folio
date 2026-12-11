@@ -1,0 +1,28 @@
+<a class="skip-link" href="#screen" (click)="$event.preventDefault(); screen.focus()">Aller au contenu</a>
+<header class="masthead"><a routerLink="/" aria-label="Maxime Flahou, accueil">MF<span aria-hidden="true">.</span></a><p>PORTFOLIO PERSONNEL <span>ÉDITION 2026</span></p></header>
+<section class="console" aria-label="Portfolio, console 8-bits">
+  <div class="bezel">
+    <p class="hardware-label" aria-hidden="true">DOT MATRIX <span>WITH CHARACTER</span></p>
+    <main #screen id="screen" tabindex="-1" aria-label="Écran du portfolio" (keydown)="keyboard($event)" (focusin)="remember($event)">
+      <nav class="screen-toolbar" aria-label="Navigation du dossier"><button type="button" (click)="back()" [disabled]="path() === '/'">← Précédent</button><span aria-hidden="true">{{ path() === '/' ? '~/' : '~' + path() }}</span></nav>
+      <router-outlet />
+    </main>
+    <span class="power" aria-hidden="true">POWER</span>
+  </div>
+  <p class="brand" aria-hidden="true">Maxime <strong>FOLIO BOY</strong><sup>01</sup></p>
+  <section class="controls" aria-label="Commandes de la console" aria-describedby="instructions">
+    <div class="dpad" role="group" aria-label="Croix directionnelle">
+      <button type="button" aria-label="Entrée précédente" (click)="move(-1)">▲</button>
+      <button type="button" aria-label="Dossier parent" (click)="back()" [disabled]="path() === '/'">◀</button>
+      <button type="button" aria-label="Ouvrir l’entrée sélectionnée" (click)="open()">▶</button>
+      <button type="button" aria-label="Entrée suivante" (click)="move(1)">▼</button>
+    </div>
+    <div class="actions" role="group" aria-label="Actions">
+      <button type="button" aria-label="B — Revenir au dossier parent" (click)="back()" [disabled]="path() === '/'">B</button>
+      <button type="button" aria-label="A — Ouvrir l’entrée sélectionnée" (click)="open()">A</button>
+    </div>
+  </section>
+  <footer class="console-footer"><a routerLink="/">START<span>Accueil</span></a><a href="#instructions" (click)="$event.preventDefault(); help.focus(); help.scrollIntoView()">SELECT<span>Aide</span></a><span class="speaker" aria-hidden="true"></span></footer>
+</section>
+<footer #help class="guide" id="instructions" tabindex="-1"><p><strong>Un parcours. Quelques boutons.</strong></p><p>Clique sur les liens ou utilise la console.</p><p><kbd>Tab</kbd> se déplacer · <kbd>Entrée</kbd> ouvrir<br>Dans l’écran : <kbd>↑</kbd> <kbd>↓</kbd> choisir · <kbd>→</kbd> ouvrir · <kbd>←</kbd> revenir</p><p class="credit">CONÇU POUR LE WEB, PAS POUR UN ÉMULATEUR.</p></footer>
+<p class="sr-only" role="status">{{ announcement() }}</p>

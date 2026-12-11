@@ -1,0 +1,11 @@
+# Generated output and local tooling
+node_modules/
+dist/
+.angular/
+coverage/
+playwright-report/
+test-results/
+*.log
+.env
+.env.*
+.DS_Store
