@@ -74,6 +74,7 @@ for (const width of [320, 1280]) {
     const shell = page.locator('.console');
     const homeHeight = await shell.evaluate(el => el.getBoundingClientRect().height);
     expect(await screen.evaluate(el => el.clientHeight)).toBe(390);
+    expect(await screen.evaluate(el => el.offsetWidth - el.clientWidth)).toBeGreaterThanOrEqual(14);
     expect(await screen.evaluate(el => el.scrollHeight > el.clientHeight)).toBeTruthy();
     await screen.focus();
     for (let i=0;i<5;i++) await page.keyboard.press('ArrowDown');
