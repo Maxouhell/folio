@@ -26,7 +26,7 @@ Données modifiables dans `public/configs/{profil,competences,experiences,format
 
 Liens et boutons HTML natifs. Tab / Maj+Tab et Entrée ; Espace active les boutons. Dans l’écran, haut/bas sélectionnent un lien, droite ouvre, gauche/Échap reviennent au dossier parent. A/B ont les mêmes actions. Aucun raccourci global, aucun piège clavier, aucun rôle application. Un déplacement de sélection met le focus sur le lien. Le focus est ramené sur le main stable lors des changements de route, y compris pendant le chargement. Liens d’évitement et d’aide, titres de document, statut de navigation.
 
-La console grandit avec son contenu : pas de texte coupé dans un écran à hauteur fixe. Cibles directionnelles 44px, focus distinct de la sélection, contrastes testés avec axe. Aucun clignotement ni animation continue. L’audit automatisé ne constitue pas une certification WCAG : validation humaine au lecteur d’écran recommandée.
+La coque reste de taille stable pour une largeur donnée. L’écran a une hauteur fixe de 390 px, avec défilement natif interne et scrollbar personnalisée olive. Le contenu reste intégralement accessible au clavier, au toucher et à la molette ; sur une fiche sans liens, haut/bas font défiler le texte. Cibles directionnelles 44px, focus distinct de la sélection, contrastes testés avec axe. Aucun clignotement ni animation continue. L’audit automatisé ne constitue pas une certification WCAG : validation humaine au lecteur d’écran recommandée.
 
 Press Start 2P est chargée via Google Fonts (SIL Open Font License), avec repli monospace. Le navigateur contacte donc Google Fonts. Aucun analytics, cookie applicatif ou backend. Le CV original et les coordonnées personnelles ne sont pas distribués.
 

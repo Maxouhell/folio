@@ -64,3 +64,35 @@ for (const width of [320, 390, 1280]) {
     await page.screenshot({path:'test-results/home-' + width + '.png',fullPage:true});
   });
 }
+
+for (const width of [320, 1280]) {
+  test('fixed shell and keyboard scrolling at ' + width + 'px', async ({page}) => {
+    await page.setViewportSize({width,height:900});
+    await page.goto('/');
+    await page.evaluate(() => document.fonts.ready);
+    const screen = page.getByRole('main');
+    const shell = page.locator('.console');
+    const homeHeight = await shell.evaluate(el => el.getBoundingClientRect().height);
+    expect(await screen.evaluate(el => el.clientHeight)).toBe(390);
+    expect(await screen.evaluate(el => el.scrollHeight > el.clientHeight)).toBeTruthy();
+    await screen.focus();
+    for (let i=0;i<5;i++) await page.keyboard.press('ArrowDown');
+    await expect(page.locator('[data-entry]').last()).toBeFocused();
+    expect(await screen.evaluate(el => el.scrollTop)).toBeGreaterThan(0);
+    const visible = await page.locator('[data-entry]').last().evaluate(el => {
+      const a=el.getBoundingClientRect(), b=el.closest('main')!.getBoundingClientRect();
+      return a.top >= b.top && a.bottom <= b.bottom;
+    });
+    expect(visible).toBeTruthy();
+    await page.goto('/#/experiences/hug');
+    await expect(page.getByRole('heading',{level:1})).toHaveText('HUG');
+    expect(await shell.evaluate(el => el.getBoundingClientRect().height)).toBeCloseTo(homeHeight,0);
+    expect(await screen.evaluate(el => el.scrollTop)).toBe(0);
+    await screen.focus();
+    await page.keyboard.press('PageDown');
+    await expect.poll(() => screen.evaluate(el => el.scrollTop)).toBeGreaterThan(0);
+    await page.getByRole('button',{name:'Entrée suivante',exact:true}).click();
+    expect(await screen.evaluate(el => el.scrollTop)).toBeGreaterThan(0);
+    await page.screenshot({path:'test-results/scroll-' + width + '.png',fullPage:true});
+  });
+}

@@ -37,6 +37,10 @@ export class App {
   }
   protected move(direction: number): void {
     const entries = Array.from(this.screen().nativeElement.querySelectorAll<HTMLElement>('[data-entry]'));
+    if (!entries.length) {
+      this.screen().nativeElement.scrollBy({ top: direction * 80 });
+      return;
+    }
     const index = nextIndex(this.selected ? entries.indexOf(this.selected) : -1, direction, entries.length);
     entries[index]?.focus();
   }
