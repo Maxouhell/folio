@@ -1,13 +1,17 @@
 <header>
-  <p class="eyebrow">PLAYER 01</p>
-  <h1 tabindex="-1">Maxime<br>Flahou<span aria-hidden="true">_</span></h1>
-  <p>Lead tech · Frontend<br>Angular / TypeScript</p>
+    <p class="eyebrow">PLAYER 01</p>
+    <h1 tabindex="-1">Maxime<br />Flahou<span aria-hidden="true">_</span></h1>
+    <p>Lead tech · Frontend<br />Angular / TypeScript</p>
 </header>
 <nav aria-label="Rubriques du portfolio">
-  <ul class="directory">
-    @for (folder of folders; track folder.id) {
-      <li><a data-entry [routerLink]="'/' + folder.id"><span>{{ folder.label }}/</span><small>{{ folder.hint }}</small></a></li>
-    }
-  </ul>
+    <ul class="directory">
+        @for (folder of folders; track folder.id) {
+            <li
+                ><a data-entry [routerLink]="'/' + folder.id"
+                    ><span>{{ folder.label }}/</span><small>{{ folder.hint }}</small></a
+                ></li
+            >
+        }
+    </ul>
 </nav>
 <p class="screen-note">5 dossiers · plein d’idées</p>

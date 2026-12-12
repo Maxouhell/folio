@@ -1,23 +1,123 @@
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
-:root { color-scheme: light; --paper: #f3f0e7; --ink: #1d301e; --ink-muted: #405537; --lcd: #c5d49b; --berry: #84264c; font-family: 'Press Start 2P', monospace; color: #33352f; background: var(--paper); font-synthesis: none; }
-* { box-sizing: border-box; }
-body { margin: 0; min-width: 280px; background-image: radial-gradient(#8b927d30 .8px, transparent .8px); background-size: 12px 12px; }
-button, a { -webkit-tap-highlight-color: transparent; }
-button { font: inherit; cursor: pointer; }
-a { color: inherit; text-underline-offset: .3em; }
-button:disabled { cursor: default; }
-:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
-main:focus { outline: 3px solid var(--ink); outline-offset: 4px; }
-.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
-.eyebrow, .screen-note { font-size: .6rem; line-height: 1.8; }
-.screen-note { margin-block: 1.4rem 0; border-top: 2px dotted var(--ink-muted); padding-top: .8rem; }
-.directory { list-style: none; padding: 0; margin: 0; }
-.directory li + li { margin-block-start: .25rem; }
-.directory a { display: grid; grid-template-columns: 1rem 1fr; gap: .35rem .5rem; min-height: 52px; padding: .65rem .5rem; text-decoration: none; border: 2px solid transparent; overflow-wrap: anywhere; }
-.directory a::before { content: '>'; grid-row: span 2; }
-.directory a small { grid-column: 2; font-family: ui-monospace, monospace; font-size: .875rem; line-height: 1.5; }
-.directory a:hover, .directory a[data-selected] { border-color: var(--ink); background: #1d301e0c; }
-.directory a:focus-visible { background: var(--ink); color: var(--lcd); outline-offset: 1px; }
-main button:not(:disabled):hover { background: var(--ink); color: var(--lcd); }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }
-@media (forced-colors: active) { .directory a { border: 1px solid LinkText; } button { border: 2px solid ButtonText !important; } }
+:root {
+    color-scheme: light;
+    --paper: #f3f0e7;
+    --ink: #1d301e;
+    --ink-muted: #405537;
+    --lcd: #c5d49b;
+    --berry: #84264c;
+    font-family: 'Press Start 2P', monospace;
+    color: #33352f;
+    background: var(--paper);
+    font-synthesis: none;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    min-width: 280px;
+    background-image: radial-gradient(#8b927d30 0.8px, transparent 0.8px);
+    background-size: 12px 12px;
+}
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+button {
+    font: inherit;
+    cursor: pointer;
+}
+a {
+    color: inherit;
+    text-underline-offset: 0.3em;
+}
+button:disabled {
+    cursor: default;
+}
+:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+}
+main:focus {
+    outline: 3px solid var(--ink);
+    outline-offset: 4px;
+}
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+.eyebrow,
+.screen-note {
+    font-size: 0.6rem;
+    line-height: 1.8;
+}
+.screen-note {
+    margin-block: 1.4rem 0;
+    border-top: 2px dotted var(--ink-muted);
+    padding-top: 0.8rem;
+}
+.directory {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.directory li + li {
+    margin-block-start: 0.25rem;
+}
+.directory a {
+    display: grid;
+    grid-template-columns: 1rem 1fr;
+    gap: 0.35rem 0.5rem;
+    min-height: 52px;
+    padding: 0.65rem 0.5rem;
+    text-decoration: none;
+    border: 2px solid transparent;
+    overflow-wrap: anywhere;
+}
+.directory a::before {
+    content: '>';
+    grid-row: span 2;
+}
+.directory a small {
+    grid-column: 2;
+    font-family: ui-monospace, monospace;
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+.directory a:hover,
+.directory a[data-selected] {
+    border-color: var(--ink);
+    background: #1d301e0c;
+}
+.directory a:focus-visible {
+    background: var(--ink);
+    color: var(--lcd);
+    outline-offset: 1px;
+}
+main button:not(:disabled):hover {
+    background: var(--ink);
+    color: var(--lcd);
+}
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+    }
+}
+@media (forced-colors: active) {
+    .directory a {
+        border: 1px solid LinkText;
+    }
+    button {
+        border: 2px solid ButtonText !important;
+    }
+}

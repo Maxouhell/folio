@@ -1,56 +1,56 @@
 {
-  "title": "Compétences",
-  "intro": "Une boîte à outils, pas un classement.",
-  "entries": [
-    {
-      "id": "frontend",
-      "label": "Frontend",
-      "subtitle": "Mon terrain de prédilection",
-      "items": [
-        "Angular",
-        "TypeScript · JavaScript",
-        "HTML · CSS",
-        "UI / UX · Figma",
-        "Vitest · Cypress"
-      ]
-    },
-    {
-      "id": "backend",
-      "label": "Backend",
-      "subtitle": "Du service à la donnée",
-      "items": [
-        "Java 8, 17, 21",
-        "Spring · Boot · Cloud",
-        "Spring Web · WebFlux",
-        "Spring Data JPA · R2DBC",
-        "Spring Security · Stream",
-        "OAuth2 · OIDC · Keycloak",
-        "PostgreSQL · MySQL · MongoDB"
-      ]
-    },
-    {
-      "id": "devops",
-      "label": "DevOps",
-      "subtitle": "Construire, livrer, observer",
-      "items": [
-        "Docker",
-        "Git · GitHub · GitLab · Bitbucket",
-        "CI / CD · SonarQube",
-        "ELK · Grafana · Sentry",
-        "Kafka"
-      ]
-    },
-    {
-      "id": "transmission",
-      "label": "Transmission",
-      "subtitle": "La technique se partage",
-      "items": [
-        "Revues de code et standards frontend",
-        "Accompagnement technique",
-        "Formation Angular, CSS, Git, Docker et Java",
-        "Encadrement d’apprentis",
-        "Entretiens techniques"
-      ]
-    }
-  ]
+    "title": "Compétences",
+    "intro": "Une boîte à outils, pas un classement.",
+    "entries": [
+        {
+            "id": "frontend",
+            "label": "Frontend",
+            "subtitle": "Mon terrain de prédilection",
+            "items": [
+                "Angular",
+                "TypeScript · JavaScript",
+                "HTML · CSS",
+                "UI / UX · Figma",
+                "Vitest · Cypress"
+            ]
+        },
+        {
+            "id": "backend",
+            "label": "Backend",
+            "subtitle": "Du service à la donnée",
+            "items": [
+                "Java 8, 17, 21",
+                "Spring · Boot · Cloud",
+                "Spring Web · WebFlux",
+                "Spring Data JPA · R2DBC",
+                "Spring Security · Stream",
+                "OAuth2 · OIDC · Keycloak",
+                "PostgreSQL · MySQL · MongoDB"
+            ]
+        },
+        {
+            "id": "devops",
+            "label": "DevOps",
+            "subtitle": "Construire, livrer, observer",
+            "items": [
+                "Docker",
+                "Git · GitHub · GitLab · Bitbucket",
+                "CI / CD · SonarQube",
+                "ELK · Grafana · Sentry",
+                "Kafka"
+            ]
+        },
+        {
+            "id": "transmission",
+            "label": "Transmission",
+            "subtitle": "La technique se partage",
+            "items": [
+                "Revues de code et standards frontend",
+                "Accompagnement technique",
+                "Formation Angular, CSS, Git, Docker et Java",
+                "Encadrement d’apprentis",
+                "Entretiens techniques"
+            ]
+        }
+    ]
 }

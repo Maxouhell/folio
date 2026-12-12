@@ -1,39 +1,35 @@
 {
-  "title": "Expériences",
-  "intro": "Du fullstack au leadership frontend.",
-  "entries": [
-    {
-      "id": "hug",
-      "label": "HUG",
-      "subtitle": "Depuis 2016 · Genève",
-      "paragraphs": [
-        "Analyste en informatique. Conception et développement d’applications Angular et Java pour les professionnels de santé."
-      ],
-      "items": [
-        "Architecture, librairies internes et standards frontend",
-        "Performance, qualité, maintenabilité et tests automatisés",
-        "CI / CD, contrôles qualité, sécurité et MCO",
-        "Revues de code et accompagnement des développeurs et consultants",
-        "Animation de la communauté frontend",
-        "Entretiens techniques, formations et encadrement de deux apprentis",
-        "Hackathons HUG, veille AngularConnect et Spring I/O"
-      ]
-    },
-    {
-      "id": "grafmiville",
-      "label": "GrafMiville",
-      "subtitle": "2015 – 2016 · Genève",
-      "paragraphs": [
-        "Développeur fullstack."
-      ]
-    },
-    {
-      "id": "synergie73",
-      "label": "Synergie73",
-      "subtitle": "2012 – 2015 · Albertville",
-      "paragraphs": [
-        "Développeur fullstack."
-      ]
-    }
-  ]
+    "title": "Expériences",
+    "intro": "Du fullstack au leadership frontend.",
+    "entries": [
+        {
+            "id": "hug",
+            "label": "HUG",
+            "subtitle": "Depuis 2016 · Genève",
+            "paragraphs": [
+                "Analyste en informatique. Conception et développement d’applications Angular et Java pour les professionnels de santé."
+            ],
+            "items": [
+                "Architecture, librairies internes et standards frontend",
+                "Performance, qualité, maintenabilité et tests automatisés",
+                "CI / CD, contrôles qualité, sécurité et MCO",
+                "Revues de code et accompagnement des développeurs et consultants",
+                "Animation de la communauté frontend",
+                "Entretiens techniques, formations et encadrement de deux apprentis",
+                "Hackathons HUG, veille AngularConnect et Spring I/O"
+            ]
+        },
+        {
+            "id": "grafmiville",
+            "label": "GrafMiville",
+            "subtitle": "2015 – 2016 · Genève",
+            "paragraphs": ["Développeur fullstack."]
+        },
+        {
+            "id": "synergie73",
+            "label": "Synergie73",
+            "subtitle": "2012 – 2015 · Albertville",
+            "paragraphs": ["Développeur fullstack."]
+        }
+    ]
 }

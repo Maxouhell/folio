@@ -1,31 +1,31 @@
 {
-  "title": "Formations",
-  "intro": "Les bases, puis l’apprentissage continu.",
-  "entries": [
-    {
-      "id": "licence",
-      "label": "Licence pro DIM",
-      "subtitle": "2014 – 2015"
-    },
-    {
-      "id": "bts",
-      "label": "BTS IRIS",
-      "subtitle": "2012 – 2014"
-    },
-    {
-      "id": "bac",
-      "label": "Bac pro ELEEC",
-      "subtitle": "2010 – 2012"
-    },
-    {
-      "id": "apprentis",
-      "label": "Formateur d’apprentis",
-      "subtitle": "2019"
-    },
-    {
-      "id": "securite",
-      "label": "Secourisme / incendie",
-      "subtitle": "2010 – 2014"
-    }
-  ]
+    "title": "Formations",
+    "intro": "Les bases, puis l’apprentissage continu.",
+    "entries": [
+        {
+            "id": "licence",
+            "label": "Licence pro DIM",
+            "subtitle": "2014 – 2015"
+        },
+        {
+            "id": "bts",
+            "label": "BTS IRIS",
+            "subtitle": "2012 – 2014"
+        },
+        {
+            "id": "bac",
+            "label": "Bac pro ELEEC",
+            "subtitle": "2010 – 2012"
+        },
+        {
+            "id": "apprentis",
+            "label": "Formateur d’apprentis",
+            "subtitle": "2019"
+        },
+        {
+            "id": "securite",
+            "label": "Secourisme / incendie",
+            "subtitle": "2010 – 2014"
+        }
+    ]
 }

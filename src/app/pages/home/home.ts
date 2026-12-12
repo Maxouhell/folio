@@ -1,5 +1,13 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { folders } from '../../catalog';
-@Component({ selector: 'app-home', imports: [RouterLink], templateUrl: './home.html', styleUrl: './home.css', changeDetection: ChangeDetectionStrategy.OnPush })
-export class Home { protected readonly folders = folders; }
+@Component({
+    selector: 'app-home',
+    imports: [RouterLink],
+    templateUrl: './home.html',
+    styleUrl: './home.css',
+    changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class Home {
+    protected readonly folders = folders;
+}

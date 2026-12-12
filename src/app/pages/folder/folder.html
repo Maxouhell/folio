@@ -1,24 +1,52 @@
 @if (!valid()) {
-  <h1 tabindex="-1">Page introuvable</h1><p>Ce dossier n’existe pas.</p><a data-entry routerLink="/">Retour à l’accueil</a>
+    <h1 tabindex="-1">Page introuvable</h1><p>Ce dossier n’existe pas.</p
+    ><a data-entry routerLink="/">Retour à l’accueil</a>
 } @else if (data.isLoading()) {
-  <h1 tabindex="-1">Lecture du dossier</h1><p role="status">Chargement…</p>
+    <h1 tabindex="-1">Lecture du dossier</h1><p role="status">Chargement…</p>
 } @else if (data.error()) {
-  <h1 tabindex="-1">Lecture impossible</h1><p role="alert">Le contenu n’a pas pu être chargé. Vérifie ta connexion.</p><button data-entry type="button" (click)="data.reload()">Réessayer</button>
+    <h1 tabindex="-1">Lecture impossible</h1
+    ><p role="alert">Le contenu n’a pas pu être chargé. Vérifie ta connexion.</p
+    ><button data-entry type="button" (click)="data.reload()">Réessayer</button>
 } @else if (data.hasValue()) {
-  @if (id()) {
-    @if (entry(); as item) {
-      <p class="eyebrow">{{ data.value().title }} /</p>
-      <h1 tabindex="-1">{{ item.label }}</h1><p class="subtitle">{{ item.subtitle }}</p>
-      @for (paragraph of item.paragraphs; track $index) { <p>{{ paragraph }}</p> }
-      @if (item.items?.length) { <ul class="facts">@for (fact of item.items; track $index) { <li>{{ fact }}</li> }</ul> }
-      @if (item.href) { <a data-entry [href]="item.href">Ouvrir le profil GitHub <span aria-hidden="true">↗</span></a> }
-    } @else { <h1 tabindex="-1">Fichier introuvable</h1><p>Cette entrée n’existe pas.</p><a data-entry [routerLink]="'/' + section()">Retour au dossier</a> }
-  } @else {
-    <h1 tabindex="-1">{{ data.value().title }}/</h1><p>{{ data.value().intro }}</p>
-    <nav [attr.aria-label]="data.value().title"><ul class="directory">
-      @for (item of data.value().entries; track item.id) { <li><a data-entry [routerLink]="['/', section(), item.id]"><span>{{ item.label }}</span><small>{{ item.subtitle }}</small></a></li> }
-      @empty { <li>Aucun fichier pour le moment.</li> }
-    </ul></nav>
-    <p class="screen-note">{{ data.value().entries.length }} fichier(s)</p>
-  }
+    @if (id()) {
+        @if (entry(); as item) {
+            <p class="eyebrow">{{ data.value().title }} /</p>
+            <h1 tabindex="-1">{{ item.label }}</h1><p class="subtitle">{{ item.subtitle }}</p>
+            @for (paragraph of item.paragraphs; track $index) {
+                <p>{{ paragraph }}</p>
+            }
+            @if (item.items?.length) {
+                <ul class="facts">
+                    @for (fact of item.items; track $index) {
+                        <li>{{ fact }}</li>
+                    }
+                </ul>
+            }
+            @if (item.href) {
+                <a data-entry [href]="item.href"
+                    >Ouvrir le profil GitHub <span aria-hidden="true">↗</span></a
+                >
+            }
+        } @else {
+            <h1 tabindex="-1">Fichier introuvable</h1><p>Cette entrée n’existe pas.</p
+            ><a data-entry [routerLink]="'/' + section()">Retour au dossier</a>
+        }
+    } @else {
+        <h1 tabindex="-1">{{ data.value().title }}/</h1><p>{{ data.value().intro }}</p>
+        <nav [attr.aria-label]="data.value().title"
+            ><ul class="directory">
+                @for (item of data.value().entries; track item.id) {
+                    <li
+                        ><a data-entry [routerLink]="['/', section(), item.id]"
+                            ><span>{{ item.label }}</span
+                            ><small>{{ item.subtitle }}</small></a
+                        ></li
+                    >
+                } @empty {
+                    <li>Aucun fichier pour le moment.</li>
+                }
+            </ul></nav
+        >
+        <p class="screen-note">{{ data.value().entries.length }} fichier(s)</p>
+    }
 }

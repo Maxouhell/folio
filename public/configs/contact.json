@@ -1,15 +1,13 @@
 {
-  "title": "Contact",
-  "intro": "On construit quelque chose ensemble ?",
-  "entries": [
-    {
-      "id": "github",
-      "label": "Retrouve-moi sur GitHub",
-      "subtitle": "@Maxouhell",
-      "paragraphs": [
-        "Mes projets et mon profil, sans détour."
-      ],
-      "href": "https://github.com/Maxouhell"
-    }
-  ]
+    "title": "Contact",
+    "intro": "On construit quelque chose ensemble ?",
+    "entries": [
+        {
+            "id": "github",
+            "label": "Retrouve-moi sur GitHub",
+            "subtitle": "@Maxouhell",
+            "paragraphs": ["Mes projets et mon profil, sans détour."],
+            "href": "https://github.com/Maxouhell"
+        }
+    ]
 }
